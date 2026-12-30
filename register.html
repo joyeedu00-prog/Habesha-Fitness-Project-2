@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join Us | Habesha Fitness</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 class="logo"> Habesha Fitness</h1>
+  <nav><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="services.html">Programs</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="register.html" class="active">Join Us</a></li></ul></nav>
+</header>
+<div class="ticker" aria-hidden="true"><div>Stronger every week &bull; Free first session &bull; Real iron &bull; Coached classes &bull; Stronger every week &bull; Free first session &bull; Real iron &bull; Coached classes &bull;</div></div>
+<main>
+<section>
+  <h2>Become a member</h2>
+  <form id="regForm" action="#" method="post">
+    <fieldset>
+      <legend>Your details</legend>
+      <div class="field"><label for="fullname">Full name</label><input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><span class="error"></span></div>
+      <div class="field"><label for="email">Email address</label><input type="email" id="email" name="email" placeholder="abebe21@gmail.com" required><span class="error"></span></div>
+      <div class="field"><label for="password">Password</label><input type="password" id="password" name="password" maxlength="10" required><span class="error"></span></div>
+      <div class="field"><label for="phone">Phone number</label><input type="tel" id="phone" name="phone" placeholder="+251911223344"required pattern="(\+251|0)[79][0-9]{8}" required><span class="error"></span></div>
+      <div class="field"><label for="dob">Date of birth</label><input type="date" id="dob" name="dob" required min="1920-01-01" max="2012-12-29"><span class="error"></span></div>
+    </fieldset>
+    <fieldset>
+      <legend>Your training</legend>
+      <div class="field" id="genderBox" required><span class="label">Gender</span>
+        <label class="inline"><input type="radio" name="gender" value="female" required> Female</label>
+        <label class="inline"><input type="radio" name="gender" value="male" required> Male</label>
+        <span class="error"></span></div>
+      <div class="field"><label for="address">Address</label><textarea id="address" name="address" rows="3"></textarea><span class="error"></span></div>
+      <div class="field" id="hobbyBox"><span class="label">Interests</span>
+        <label class="inline"><input type="checkbox" name="hobby" value="strength"> Strength</label>
+        <label class="inline"><input type="checkbox" name="hobby" value="cardio"> Cardio</label>
+        <label class="inline"><input type="checkbox" name="hobby" value="mobility"> Mobility</label>
+        <span class="error"></span></div>
+    </fieldset>
+    <button type="submit">Submit</button>
+    <button type="reset" class="ghost">Reset</button>
+  </form>
+</section>
+</main>
+<footer>
+  <p>&copy; 2026  Habesha Fitness. Made by: Yohannes , Yosef, Haleluya.</p>
+  <p>Training tips: <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener">World Health Organization</a></p>
+</footer>
+</body>
+</html>
